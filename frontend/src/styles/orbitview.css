@@ -1,0 +1,134 @@
+:root {
+  --ov-bg: #06101f;
+  --ov-bg-deep: #040b16;
+  --ov-surface: #0b1729;
+  --ov-surface-2: #0e1c31;
+  --ov-surface-3: #12233c;
+
+  --ov-border: rgba(148, 163, 184, 0.13);
+  --ov-border-strong: rgba(99, 132, 255, 0.28);
+
+  --ov-text: #f7f9ff;
+  --ov-text-soft: #c1cbe0;
+  --ov-text-muted: #71809a;
+
+  --ov-primary: #667cff;
+  --ov-primary-light: #8293ff;
+  --ov-primary-soft: rgba(102, 124, 255, 0.13);
+
+  --ov-cyan: #21d4c4;
+  --ov-green: #27d39a;
+  --ov-yellow: #f4b942;
+  --ov-orange: #ff805f;
+  --ov-red: #ff5f72;
+
+  --ov-radius-sm: 8px;
+  --ov-radius-md: 14px;
+  --ov-radius-lg: 18px;
+  --ov-radius-xl: 22px;
+
+  --ov-shadow:
+    0 18px 50px rgba(0, 0, 0, 0.2);
+
+  --ov-sidebar-width: 216px;
+  --ov-transition: 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--ov-bg-deep);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(
+      circle at 78% 8%,
+      rgba(82, 101, 255, 0.08),
+      transparent 28%
+    ),
+    var(--ov-bg);
+  color: var(--ov-text);
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(102, 124, 255, 0.35);
+  color: white;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06101f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #263650;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #344766;
+}
+
+/* Global utility */
+
+.ov-eyebrow {
+  margin-bottom: 7px;
+  color: #7890ff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ov-muted {
+  color: var(--ov-text-muted);
+}
+
+.ov-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
